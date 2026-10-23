@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estágio · release 3</title>
+<style>
+:root{--navy:#002a3a;--mint:#49c5b1;--txt:#29434b;--muted:#566970;--line:#e1e8eb;--paper:#f4f8f8;--gold:#eeb134}
+*{box-sizing:border-box}body{margin:0;background:#eef2f3;color:var(--txt);font:15px/1.65 Arial,Helvetica,sans-serif}
+.wrap{max-width:1300px;margin:0 auto;padding:0 20px 80px}
+header.top{margin:0 0 24px;padding:36px 0 28px;background:var(--navy);color:#fff}
+header.top .wrap{padding-bottom:0}
+header.top p.e{margin:0 0 8px;color:var(--mint);font-size:12px;font-weight:700;letter-spacing:1.4px}
+header.top h1{margin:0 0 8px;font-size:28px;line-height:1.2}header.top p{max-width:1000px;margin:0 0 16px;color:#d5e8ea}
+.btns{display:flex;flex-wrap:wrap;gap:8px}.btns a{display:inline-block;padding:8px 16px;border-radius:8px;background:var(--mint);color:var(--navy);font-size:14px;font-weight:700;text-decoration:none}
+nav.ir{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}nav.ir a{padding:6px 12px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--navy);font-size:14px;font-weight:700;text-decoration:none}
+.card{margin:0 0 24px;padding:24px;border:1px solid var(--line);border-radius:16px;background:#fff}
+.card h2{margin:0 0 4px;color:var(--navy);font-size:22px}.card h3{margin:24px 0 10px;color:var(--navy);font-size:16px}
+.prob{max-width:1100px;margin:0 0 16px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+figure{margin:0;overflow:hidden;border:1px solid var(--line);border-radius:12px;background:#fff}figure img{display:block;width:100%}figure a{display:block;cursor:zoom-in}
+figcaption{padding:12px 16px;border-top:1px solid var(--line);font-size:14px}figcaption b{display:block;margin:0 0 2px;color:var(--navy);font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--navy);background:var(--paper)}
+td.n{font-weight:700;color:var(--navy)}
+.ok{color:#1d6b5e;font-weight:700}.x{color:#a3301a;font-weight:700}
+code{padding:1px 6px;border-radius:4px;background:var(--paper);font-size:13px;overflow-wrap:anywhere}
+ul,ol{padding-left:20px}li{margin:0 0 6px}
+.perg{border:2px solid var(--mint)}
+@media (max-width:1000px){.grid,.g3{grid-template-columns:1fr}}
+.alt{font-style:italic}
+td.fn code{white-space:nowrap;overflow-wrap:normal}
+.warn{border:2px solid var(--gold);background:#fffaf0}
+
+
+
+.warn{border:2px solid var(--gold);background:#fffaf0}
+</style></head><body>
+<header class="top"><div class="wrap"><p class="e">PÁGINA DE ESTÁGIO · RELEASE 3</p><h1>Recontratação · perfil só como navegação · passos clicáveis · prévias corrigidas</h1>
+<p>Feita a partir da release 2. Usuários se confundiam quando a página “apagava” ao escolher um perfil no topo. Agora a escolha só marca o botão e mostra o “Seu roteiro”; o restante da página fica igual para todos. Na 1.1 e nos tutoriais de abertura no SEI e de movimentação no Hércules, os traços de progresso passaram a ser clicáveis. A tem o menu lateral flutuante; B põe um “Voltar ao topo” no fim de cada subseção.</p>
+<div class="btns"><a href="previa-estagiario-release3-A.html">Prévia A · com menu flutuante</a><a href="previa-estagiario-release3-B.html">Prévia B · com “Voltar ao topo”</a></div></div></header>
+<div class="wrap">
+<section class="card warn"><h2>Para publicar</h2><ul>
+<li>Arquivos para o portal: <code>estagiario-release3-A.html</code> ou <code>estagiario-release3-B.html</code>. As prévias e o render servem só para conferir.</li>
+<li>Depois de publicar, escolha um perfil no topo: os itens abaixo não devem mais ficar apagados nem acinzentados.</li>
+<li>Confira o novo 3.2 Recontratação, logo acima de Remanejamento e permuta, que agora é 3.3.</li>
+<li>Na 1.1 e nos dois tutoriais, clique num traço da barra acima do “Passo N de …”: o passo deve trocar sem a página rolar.</li>
+</ul></section>
+<section class="card"><h2>Novo 3.2 · Recontratação de estagiários</h2>
+<p class="prob">Novo bloco logo acima de “Remanejamento e permuta”, que passou a ser 3.3. Ele usa os mesmos componentes do 1.3 (Aproveitamento): texto de abertura, “Como solicitar…” com cartões, regra em destaque e aviso amarelo. Os passos ficam em uma coluna, rotulados “Passo 1” a “Passo 5”, como lista ordenada.</p>
+<table><tr><th>Onde</th><th>O que mudou</th></tr>
+<tr><td class="n">Numeração</td><td>3.1 No dia a dia · <b>3.2 Recontratação</b> · 3.3 Remanejamento e permuta</td></tr>
+<tr><td class="n">Menu lateral (A)</td><td>“Recontratação” entre “No dia a dia” e “Remanejamento e permuta”</td></tr>
+<tr><td class="n">Seu roteiro</td><td>“Recontratação” logo depois de “Renovação…” nos roteiros de Unidades e de Estagiários</td></tr>
+<tr><td class="n">Trilha (etapa 03)</td><td>“Rotina, recontratação, remanejamento e permuta”</td></tr>
+<tr><td class="n">Busca e atalhos</td><td>Entram sozinhos, porque o índice é montado a partir dos títulos dos blocos</td></tr>
+<tr><td class="n">B</td><td>“Voltar ao topo” no fim do bloco, como nas demais subseções</td></tr></table>
+<h3>Links</h3>
+<ul><li><b>Quem chega pela mudança de curso:</b> o tema “Renovação e mudança de curso” (3.1) ganhou “Veja o passo a passo em Recontratação de estagiários”. Na FAQ 31, a última frase citava entre aspas uma orientação (“Alteração de Curso e/ou Instituição de Ensino e Impossibilidade de Renovação do Termo de Compromisso”) que não existe na página. Agora ela diz “Para saber como proceder em caso de alteração de curso e/ou de instituição de ensino, veja Recontratação de estagiários”, com link.</li>
+<li><b>Decreto Judiciário nº 345/2019:</b> mesmo endereço do bloco Legislação. Abre em nova aba, com ↗ e aviso “(abre em nova aba)” para o leitor de tela.</li>
+<li><b>“documentação de uma nova admissão”</b> (passo 3): leva ao 2.1 Documentos para a admissão, na mesma página. O texto do link diz para onde ele vai.</li></ul>
+<h3>Ajustes no texto enviado</h3>
+<ul><li>As palavras em maiúsculas (RECONTRATAÇÃO, ATUALIZADA, ADMISSÃO, RESCISÃO, INÍCIO) viraram negrito ou texto normal. Leitores de tela às vezes soletram palavras em maiúsculas, e a página usa negrito para destaque.</li>
+<li>“(máximo 30 dias)” virou “(emitida há no máximo 30 dias)”, como nos demais documentos da página.</li>
+<li>A nota “*” virou uma regra em destaque: “A data de efeito da rescisão define quando a tarefa de recontratação pode ser aberta”, com o exemplo de 15/5 e 16/5.</li>
+<li>A nota “**” virou o aviso “Importante”: “Entre a rescisão e o início do novo contrato, o estagiário deve se afastar das atividades. Esses dias não geram pagamento de bolsa-auxílio nem de auxílio-transporte.”</li>
+<li>No passo 4, a ordem ficou “rescindir o termo ou, se houver tarefa de renovação aberta, pedir o cancelamento dela para então rescindir”. O sentido é o mesmo.</li></ul>
+<h3>Acessibilidade</h3>
+<ul><li>O rótulo “Passo N” usa o teal do 1.3. O mint da etapa 3 daria 4,23:1, abaixo dos 4,5:1 exigidos para texto de 12 px.</li>
+<li>A e B: o “Aumentar a fonte” acompanha, nada fica fora da tela em 320 px e nenhum texto fica cortado com o espaçamento da WCAG 1.4.12.</li></ul>
+</section>
+<section class="card"><h2>O que mudou</h2>
+<p class="prob">Só o CSS mudou: as regras foram comentadas com a marca <code>[r3]</code>, e o script não foi tocado. Ele continua pondo as classes de perfil, mas sem as regras elas não têm efeito. Para voltar atrás, basta descomentar as regras marcadas.</p>
+<table><tr><th>Ao escolher um perfil</th><th>Release 2</th><th>Release 3</th></tr>
+<tr><td class="n">Botão do perfil marcado</td><td class="ok">sim</td><td class="ok">sim</td></tr>
+<tr><td class="n">“Seu roteiro” com os links do perfil</td><td class="ok">sim</td><td class="ok">sim</td></tr>
+<tr><td class="n">Conteúdo de outros perfis apagado e sem cor</td><td>sim</td><td class="x">não</td></tr>
+<tr><td class="n">Seções e links de índice, trilha, rodapé e menu lateral apagados</td><td>sim</td><td class="x">não</td></tr>
+<tr><td class="n">Selo dourado “Para você” nos títulos</td><td>sim</td><td class="x">não</td></tr>
+<tr><td class="n">Barra flutuante “Destacando para X · n itens” (A)</td><td>sim</td><td class="x">não</td></tr></table>
+<h3>Regras comentadas</h3>
+<ul><li>15 regras só de perfil, comentadas inteiras.</li>
+<li>3 regras que juntavam a busca e o perfil (trilha, trilha ao passar o mouse e rodapé): só a parte do perfil foi comentada. O esmaecimento dos resultados da busca continua igual.</li>
+<li>Um comentário <code>[r3]</code> no início do CSS explica a mudança. O editor do portal conservou comentários no Backup 261014. Se ele apagar os do CSS, as regras somem junto, e o resultado na tela é o mesmo.</li></ul>
+<h3>Conferido no Chrome</h3>
+<ul><li>Escolhi cada um dos 4 perfis, em A e B, e comparei o estado visual de todos os elementos da página com o estado sem perfil. Só mudaram o botão e o roteiro. Na release 2, o mesmo teste acusa de 28 a 45 elementos alterados por perfil.</li>
+<li>As 20 regras da busca continuam ativas, com as mesmas declarações.</li>
+<li>A e B: o “Aumentar a fonte” acompanha, nada fica fora da tela em 320 px e nenhum texto fica cortado com o espaçamento da WCAG 1.4.12.</li></ul>
+</section>
+<section class="card"><h2>1.1 Etapas · barra de passos clicável</h2>
+<p class="prob">Cada traço da barra de progresso agora é um link para o passo correspondente. A barra continua igual: os traços preenchidos até o passo atual, nas mesmas posições, tamanhos e cores.</p>
+<ul><li><b>Sem script novo:</b> cada traço está dentro de um <code>&lt;a data-tab="pN" href="#tjpr-estagio-passo-N"&gt;</code>. O script de abas que já existe faz a troca do passo, sem rolar a página, e marca o passo na lista ao lado. Sem script, o link leva ao passo.</li>
+<li><b>Área de clique:</b> 24 px de altura, por padding e margem negativa, sem mexer no layout. Ao passar o mouse, aparecem a mãozinha, o traço um pouco mais escuro e o nome do passo (<code>title</code>).</li>
+<li><b>Acessibilidade:</b> a barra continua escondida do leitor de tela, e os traços ficam fora do Tab (<code>tabindex="-1"</code>). Teclado e leitor de tela já têm a lista de passos ao lado, que faz o mesmo, então não foram adicionadas 10 paradas repetidas por passo.</li>
+<li><b>Editor do portal:</b> nenhum elemento vazio novo, porque o <code>&lt;a&gt;</code> contém o <code>&lt;i&gt;</code>, que o editor conserva.</li>
+<li><b>Conferido no Chrome (A e B, 1280 e 600 px):</b> clicar no 7º traço abre o passo 7, marca o passo 7 na lista, atualiza o endereço e não rola a página. Nos passos 1 e 7, a barra fica idêntica à da release 2 em posição, tamanho e cor. Nenhum elemento focável ficou dentro de área escondida do leitor de tela.</li></ul>
+</section>
+<section class="card"><h2>Tutoriais de abertura no SEI e de movimentação no Hércules · traços clicáveis</h2>
+<p class="prob">Nos dois tutoriais de 5 passos, os traços acima do “Passo N de 5” agora levam direto ao passo. O visual é o mesmo: comparei os traços com a release 2 em 1280 e 600 px, e eles têm as mesmas posições, tamanhos e cores.</p>
+<ul><li><b>Diferença em relação à 1.1:</b> esses tutoriais não têm lista de passos, só “Anterior” e “Próximo passo”. Aqui a barra é o único jeito de ir direto a um passo, então ela é acessível. É um grupo “Ir para o passo”, cada traço é um link com nome (“Passo 3 de 5: Incluir documento”), o passo atual leva <code>aria-current="step"</code>, e os traços entram no Tab.</li>
+<li><b>Foco:</b> ao trocar de passo, o foco vai para o “Passo N de 5” do novo passo, como já acontecia com “Anterior” e “Próximo passo”. Para isso, só foi ampliado o seletor do tratador que já existia no script. Não há script novo.</li>
+<li><b>Mouse:</b> área de clique de 24 px de altura, mãozinha, traço mais escuro ao passar o mouse e o nome do passo no <code>title</code>.</li>
+<li><b>Conferido no Chrome (A e B):</b> clicar no 4º traço abre o passo 4, move o foco, atualiza o endereço e não rola a página.</li></ul>
+</section>
+<section class="card"><h2>“Quem resolve?” quebrado nas prévias</h2>
+<p class="prob">Os assuntos do “Quem resolve?” apareciam como links soltos, com o ícone em cima do texto, nas <b>prévias e no render</b> desde a release 1. Os arquivos de publicação (<code>estagiario-releaseN-A/B.html</code>) e o conteúdo salvo no portal (Backup 261014) <b>não</b> têm o problema: conferi o estilo calculado nos três.</p>
+<ul><li><b>Causa:</b> o build da release 1 trocou <code>.qr-c button</code> por <code>.qr-c [data-src]</code> e passou o quadro da bolsa para lista só no primeiro <code>&lt;style&gt;</code> da página. Nas prévias, esse primeiro bloco é o da moldura, não o do conteúdo. Por isso o quadro de valores da bolsa também aparecia sem a grade nas prévias.</li>
+<li><b>Correção:</b> as prévias e o render agora recebem o CSS do próprio arquivo de publicação. O conteúdo delas ficou idêntico ao que vai para o portal.</li></ul>
+</section>
+</div></body></html>
